@@ -3,13 +3,7 @@
   "version": "0.1.0",
   "description": "{{description}}",
   "type": "module",
-  "main": "./src/index.ts",
-  "exports": {
-    ".": "./src/index.ts",
-    "./client": "./src/client.ts",
-    "./types": "./src/types.ts",
-    "./server": "./src/server.ts"
-  },
+  "main": "src/index.ts",
   "scripts": {
     "dev": "bun run --hot src/server.ts",
     "test": "bun test",
@@ -18,9 +12,5 @@
   "devDependencies": {
     "@types/bun": "catalog:",
     "arktype": "catalog:"
-  },
-  "peerDependencies": {
-    "typescript": "catalog:",
-    "@platform/event-sourcing": "workspace:*"
   }
 }
